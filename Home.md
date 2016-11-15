@@ -1,0 +1,1 @@
+In this project, we are going to investigate and implement image segmentation algorithm using Network Flow Min-cut and following the construction in Kleinberg and Tardos’ Algorithm Design. We may also look into extending the algorithm to more than two segments and involving more features into likelihood computation, time allowing. 
